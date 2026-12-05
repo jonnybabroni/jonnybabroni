@@ -5,8 +5,4 @@
 
 
 
- account for pt even tho i barely play that game✌🏻😂
-
- yo thx for help with ts @waynesheir
-
-
+ account for pt even tho i barely play that game
