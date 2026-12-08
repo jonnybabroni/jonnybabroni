@@ -11,6 +11,6 @@
 
   <p align="center">$\color{#8E7C77}{\textsf{17}}$ $\color{##604E4F}{\textsf{.}}$ $\color{#604E4F}{\textsf{he}}$ $\color{#B59E94}{\textsf{/}}$ $\color{#D6C9B2}{\textsf{him}}$ 
 
-  <p align="center">$\color{#A28B86}{\textsf{Anyone}}$ $\color{#8E7C77}{\textsf{can}}$ $\color{#604E4F}{\textsf{int}}$ $\color{#402C32}{\textsf{/}}$ $\color{#4D4B56}{\textsf{i}}$ $\color{#1F1D24}{\textsf{block}}$ $\color{#31313B}{\textsf{freely}}$ $\color{#48BAF6}{\textsf{/}}$ $\color{#48BAF6}{\textsf{c+h}}$ $\color{#48BAF6}{\textsf{Anyone}}$ $\color{#48BAF6}{\textsf{idc}}$ $\color{#48BAF6}{\textsf{^_^}}$
+  <p align="center">$\color{#A28B86}{\textsf{Anyone}}$ $\color{#8E7C77}{\textsf{can}}$ $\color{#604E4F}{\textsf{int}}$ $\color{#402C32}{\textsf{/}}$ $\color{#4D4B56}{\textsf{i}}$ $\color{#1F1D24}{\textsf{block}}$ $\color{#31313B}{\textsf{freely}}$ $\color{#48BAF6}{\textsf{/}}$ $\color{#48BAF6}{\textsf{c+h}}$ $\color{#48BAF6}{\textsf{Anyone}}$
     
 </div>
