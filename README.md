@@ -1,6 +1,12 @@
 <div align="center">
   <img align="right" src="https://i.postimg.cc/rsf1YZR4/In-Shot-20261208-072044595.png" width="350">
 
+
+
+ 
+<p align="center"> <img src="https://i.postimg.cc/tgCfmwcs/ca59c7300ea299fc9f429da8e7924e5c.gif" width="70">
+
+
 <p align="center">$\color{#1F1D24}{\textsf{Name}}$ $\color{#402C32}{\textsf{is}}$ $\color{#604E4F}{\textsf{Jonny}}$
 
   <p align="center">$\color{#8E7C77}{\textsf{17}}$ $\color{#A28B86}{\textsf{he}}$ $\color{#B59E94}{\textsf{/}}$ $\color{#D6C9B2}{\textsf{him}}$ 
