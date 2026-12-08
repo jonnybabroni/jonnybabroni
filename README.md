@@ -11,7 +11,7 @@
 
   <p align="center">$\color{#8E7C77}{\textsf{17}}$ $\color{##604E4F}{\textsf{.}}$ $\color{#604E4F}{\textsf{he}}$ $\color{#B59E94}{\textsf{/}}$ $\color{#D6C9B2}{\textsf{him}}$ 
 
-  <p align="center">$\color{#A28B86}{\textsf{Anyone}}$ $\color{#8E7C77}{\textsf{can}}$ $\color{#604E4F}{\textsf{int}}$ $\color{#402C32}{\textsf{/}}$ $\color{#4D4B56}{\textsf{i}}$ $\color{#1F1D24}{\textsf{block}}$ $\color{#31313B}{\textsf{freely}}$ $\color{#48BAF6}{\textsf{/}}$ $\color{#48BAF6}{\textsf{c+h}}$ $\color{#48BAF6}{\textsf{Anyone}}$ $\color{#48BAF6}{\textsf{idc}}$ $\color{#48BAF6}{\textsf{ (๑¯◡¯๑) }}$
+  <p align="center">$\color{#A28B86}{\textsf{Anyone}}$ $\color{#8E7C77}{\textsf{can}}$ $\color{#604E4F}{\textsf{int}}$ $\color{#402C32}{\textsf{/}}$ $\color{#4D4B56}{\textsf{i}}$ $\color{#1F1D24}{\textsf{block}}$ $\color{#31313B}{\textsf{freely}}$ $\color{#29272F}{\textsf{/}}$ $\color{#402C32}{\textsf{c+h}}$ $\color{#604E4F}{\textsf{Anyone}}$ $\color{#8E7C77}{\textsf{idc}}$ $\color{#A28B86}{\textsf{ (๑¯◡¯๑) }}$
 
   <p align="center">$\color{#48BAF6}{\textsf{you}}$ $\color{#48BAF6}{\textsf{can}}$ $\color{#48BAF6}{\textsf{find}}$ $\color{#48BAF6}{\textsf{me}}$ $\color{#48BAF6}{\textsf{anywhere}}$ $\color{#48BAF6}{\textsf{on}}$ $\color{#48BAF6}{\textsf{the}}$ $\color{#48BAF6}{\textsf{map}}$ $\color{#48BAF6}{\textsf{chilling}}$
 
