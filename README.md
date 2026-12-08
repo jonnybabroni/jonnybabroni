@@ -15,7 +15,7 @@
 
   <p align="center">$\color{#B59E94}{\textsf{you}}$ $\color{#D6C9B2}{\textsf{can}}$ $\color{#E6E0C4}{\textsf{find}}$ $\color{#A28B86}{\textsf{me}}$ $\color{#8E7C77}{\textsf{anywhere}}$ $\color{#604E4F}{\textsf{on}}$ $\color{#402C32}{\textsf{the}}$ $\color{#4D4B56}{\textsf{map}}$ $\color{#1F1D24}{\textsf{chilling}}$
 
-  <p align="center">$\color{#48BAF6}{\textsf{sometimes}}$ $\color{#48BAF6}{\textsf{i}}$ $\color{#48BAF6}{\textsf{quit}}$ $\color{#48BAF6}{\textsf{the}}$ $\color{#48BAF6}{\textsf{game}}$ $\color{#48BAF6}{\textsf{for}}$ $\color{#48BAF6}{\textsf{a}}$ $\color{#48BAF6}{\textsf{while}}$
+  <p align="center">$\color{#1F1D24}{\textsf{sometimes}}$ $\color{#4D4B56}{\textsf{i}}$ $\color{#402C32}{\textsf{quit}}$ $\color{#604E4F}{\textsf{the}}$ $\color{#8E7C77}{\textsf{game}}$ $\color{#A28B86}{\textsf{for}}$ $\color{#E6E0C4}{\textsf{a}}$ $\color{#D6C9B2}{\textsf{while}}$
 
   <p align="center">$\color{#48BAF6}{\textsf{English}}$ $\color{#48BAF6}{\textsf{is}}$ $\color{#48BAF6}{\textsf{not}}$ $\color{#48BAF6}{\textsf{my}}$ $\color{#48BAF6}{\textsf{first}}$ $\color{#48BAF6}{\textsf{language}}$
 
