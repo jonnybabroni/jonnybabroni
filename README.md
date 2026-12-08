@@ -22,7 +22,7 @@
 
  
  
-<p align="center"> <img src="" width="70">
+<p align="center"> <img src="https://i.postimg.cc/B683rTH2/0f69f03ab9a2d94bb6df68443f7b5dcc.gif" width="70">
 
 
    
