@@ -15,3 +15,31 @@
 
 </div>
 
+<br>
+
+
+<div align="left">
+<details>
+<summary>‼️</summary>
+
+<br>
+
+dni list: 
+Pro/darkship or problematic ship supporters.
+Problematic people in general.
+Drama seekers A BIG FAT DNI!! I'm here to have fun and chill with people not deal with drama.
+People who support any kind of homophobia (trans,lesb,bi,gay...etc.)
+People who constantly get into conflicts with others on pt like what are you even doing here? having fun or starting more drama? DNI!!
+
+<br>
+
+int: 
+If you don't see yourself on my DNI list feel free to interact!
+STH ships INT!! OUUU I LOVE THIS FANDOMMM. Any ship is welcome (except problematic ones of course)!
+
+<br>
+
+got any questions ? use my ata !
+
+</details>
+</div>
